@@ -1,6 +1,19 @@
-Welcome to the eye-boof wiki!
+Welcome to the wiki pages of **eye-boof**!
 
-To see some examples for specific topics, follow these links:
+![color eye](http://png-3.vector.me/files/images/8/0/807142/realistic_vector_eye_thumb.jpg)
 
-* [image segmentation](https://github.com/boechat107/eye-boof/wiki/ImageSegmentation)
-* [binary images](https://github.com/boechat107/eye-boof/wiki/Binary-Images)
+**eye-boof** is a small library of image processing algorithms completely based
+on [BoofCV](http://boofcv.org/). **eye-boof** aims to provide a much smaller set
+of functionalities than BoofCV, focused on simplicity and the most general
+algorithms. For applications beyond that, it's strongly recommended to use
+BoofCV directly.
+
+## Examples
+
+* [Image segmentation](Image_Segmentation)
+
+Contributions are more than welcome!
+
+## Resources
+
+* [BoofCV's manual](http://boofcv.org/index.php?title=Manual), tutorial and examples
