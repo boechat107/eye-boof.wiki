@@ -50,7 +50,8 @@ whole image. However, due to noise and nonuniform illumination, there are many
 cases where a global value is ineffective and we end up either losing important
 information or keeping a high level of noise, or both.
 
-Let's use a picture of a text as an example[^1] and apply a global threshold to it:
+Let's use a picture of a text as an example<sup>[1](#lena-url)</sup> and
+apply a global threshold to it:
 
 ``` clojure
 (def sonnet-lena (load-image->gray-u8 "sonnet_for_lena.gif"))
@@ -70,7 +71,7 @@ Let's use a picture of a text as an example[^1] and apply a global threshold to 
 As we can see, a global threshold is completely ineffective due to the poor and
 nonuniform illumination. An alternative solution is the calculation of **local** or
 **adaptive** threshold values, where a value is calculated at every point
-$`(x, y)`$ of the image based on properties of its neighborhood.
+`(x, y)` of the image based on properties of its neighborhood.
 
 An implementation of this strategy is `local-square-threshold`, which basically
 works like a moving average along the image.
@@ -86,4 +87,4 @@ works like a moving average along the image.
  <img alt='sonnet local' src='images/sonnet_for_lena-local.png' width='200'>
 </div>
 
-[^1]: Picture taken from the URL http://homepages.inf.ed.ac.uk/rbf/HIPR2/images/son1.gif.
+<a name="lena-url">1</a>: Picture taken from the URL http://homepages.inf.ed.ac.uk/rbf/HIPR2/images/son1.gif.
