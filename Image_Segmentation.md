@@ -63,7 +63,7 @@ Let's use a picture of a text as an example[^1] and apply a global threshold to 
 ```
 
 <div style='display:inline-block;width:100%;'>
- <img alt='sonnet original' src='images/sonnet_for_lena.git' width='200'>
+ <img alt='sonnet original' src='images/sonnet_for_lena.gif' width='200'>
  <img alt='sonnet otsu' src='images/sonnet_for_lena-otsu.png' width='200'>
 </div>
 
@@ -82,7 +82,7 @@ works like a moving average along the image.
 ```
 
 <div style='display:inline-block;width:100%;'>
- <img alt='sonnet original' src='images/sonnet_for_lena.git' width='200'>
+ <img alt='sonnet original' src='images/sonnet_for_lena.gif' width='200'>
  <img alt='sonnet local' src='images/sonnet_for_lena-local.png' width='200'>
 </div>
 
