@@ -21,4 +21,5 @@ Contributions are more than welcome!
 * [Digital Image Processing](https://www.amazon.com/Digital-Image-Processing-Rafael-Gonzalez/dp/013168728X)
 by Rafael C. Gonzalez and Richard E. Woods
 
-* [Reading text from images](http://boechat107.github.io/introduction-to-ocr/)
+* [Reading text from images](http://boechat107.github.io/introduction-to-ocr/), blog post
+about basic OCR concepts
