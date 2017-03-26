@@ -17,3 +17,8 @@ Contributions are more than welcome!
 ## Resources
 
 * [BoofCV's manual](http://boofcv.org/index.php?title=Manual), tutorial and examples
+
+* [Digital Image Processing](https://www.amazon.com/Digital-Image-Processing-Rafael-Gonzalez/dp/013168728X)
+by Rafael C. Gonzalez and Richard E. Woods
+
+* [Reading text from images](http://boechat107.github.io/introduction-to-ocr/)
